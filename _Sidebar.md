@@ -1,8 +1,22 @@
 - [[Initialisation|starter]] et [[QuickStart|quickstart]]
-* test
 - [[Problème et Analyse| problem]]
 - [[Module de WebScraping|scrap]]
+  - Présentation
+  - Aspects Techniques
 - [[Module de Diffusion de Prix|diffusion]]
+  - Présentation
+  - Aspects techniques
 - [[Module d'Optimisation du stockage| stor_opt]]
+  - Présentation
+  - Modélisation
+  - Optimisation
+  - Distribution
+  - Pour aller plus loin 
 - [[Web App|app]]
+  - Présentation
+  - Aspects techniques
 - [[Jeux de Tests|test]]
+  - Test Scrap
+  - Test Diffusion
+  - Test Stockage
+  - Test WebApp
