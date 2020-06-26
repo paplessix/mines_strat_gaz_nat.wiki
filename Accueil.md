@@ -9,4 +9,15 @@ Encadrant : _Philippe Abiven_
 Ce repository correspond au projet développé sous la supervision de **E_Cube** et Philippe Abiven, dans le cadre d'un projet informatique du cycle d'ingénieur des Mines de Paris.
 
 #### Si vous débutez
-Suivez le guide en commençant à la page [[QuickStart|starter]], vous comprendrez, en suivant les liens, tous les secrets de notre implémentation
+Suivez le guide en commençant à la page [[Starter-Guide|starter]], vous comprendrez, en suivant les liens, tous les secrets de notre implémentation
+
+#### Si vous êtes déjà plus aguerri 
+
+Vous pouvez accéder directement  à :
+- Initialisation
+- Probléme et Analyse
+- Module de WebScraping
+- Module de Diffusion de Prix
+- Module d'Optimisation du stockage 
+- Web App
+- Jeux de Tests
