@@ -1,4 +1,4 @@
-- [[Initialisation|starter]] et [[QuickStart|quickstart]]
+- [[Initialisation|Installation]] et [[QuickStart|quickstart]]
 - [[Problème et Analyse| problem]]
 - Module de WebScraping
   - [[Présentation|scrap]]
@@ -7,7 +7,7 @@
   - [[Présentation|diffusion]]
   - [[Aspects techniques|diffusion_tech]]
 - Module d'Optimisation du stockage
-  - [[Présentation|stor_opt]]
+  - [[Présentation|storage_optimisation]]
   - [[Modélisation| model]]
   - [[Optimisation| opti]]
   - [[Distribution des calculs| distrib ]]
