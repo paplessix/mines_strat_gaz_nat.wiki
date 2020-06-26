@@ -14,10 +14,10 @@ Suivez le guide en commençant à la page [[Starter-Guide|starter]], vous compre
 #### Si vous êtes déjà plus aguerri 
 
 Vous pouvez accéder directement  à :
-- Initialisation
-- Probléme et Analyse
-- Module de WebScraping
-- Module de Diffusion de Prix
-- Module d'Optimisation du stockage 
-- Web App
-- Jeux de Tests
+- [[Initialisation|starter]] et [[QuickStart|quickstart]]
+- [[Problème et Analyse| problem]]
+- [[Module de WebScraping|scrap]]
+- [[Module de Diffusion de Prix|diffusion]]
+- [[Module d'Optimisation du stockage| stor_opt]]
+- [[Web App|app]]
+- [[Jeux de Tests|test]]
