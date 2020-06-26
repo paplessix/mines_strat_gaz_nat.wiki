@@ -14,7 +14,7 @@ Suivez le guide en commençant à la page [[Installation|Installation]], vous co
 #### Si vous êtes déjà plus aguerri 
 
 Vous pouvez accéder directement  à :
-- [[Initialisation|starter]] et [[QuickStart|Quickstart]]
+- [[Initialisation|Installation]] et [[QuickStart|Quickstart]]
 - [[Problème et Analyse| Problème_et_analyse]]
 - [[Module de WebScraping|WebScraper]]
 - [[Module de Diffusion de Prix|Diffusion_prix]]
