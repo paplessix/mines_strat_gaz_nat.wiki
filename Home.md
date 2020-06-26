@@ -1,6 +1,11 @@
 # Modèle de valorisation marché des stockages de gaz naturel
 
 ### Mines - Paristech UE 22
+<p align="center">
+<img src = https://upload.wikimedia.org/wikipedia/commons/b/b0/Mines_paristech.png width = 200 align = jsutify> <img src = https://media-exp1.licdn.com/dms/image/C4E0BAQHa_LD1qUJ5XA/company-logo_200_200/0?e=2159024400&v=beta&t=RtJ37qX8YwDwZhCwOV1CIgqkBgqtN6U3TYxEdwgA1ys width = 90>
+</p>
+
+
 
 Auteurs : _Sebastian Partarrieu, Pierre-Adrien Plessix, Youri Tchouboukoff_
 
