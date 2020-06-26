@@ -26,4 +26,6 @@ python strat_gaz/scrap/scrap_saver.py -d data_directory -p Product_type -s Speci
 
 > ⚠️ Attention il est nécessaire de posséder une version de chrome compatible avec le driver utilisé. Cf le site adhoc de [[Google|https://chromedriver.chromium.org/]]
 
+> ⚠️ Attention le site de Powernext est souvent Down autour de 19h30, ce qui correspond à l'heure où ils mettent à jour leurs données.
+
 **L'intégralité des prix spots et forwards extraits de Powernext depuis sur le projet sont disponibles à la visualisation dans la Web_App**
