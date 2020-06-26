@@ -1,5 +1,3 @@
-# Installation
-
 _Guide pour expliquer comment se faire une install du repository_
 
 1. Installer le repository en tapant en invite de commande :
