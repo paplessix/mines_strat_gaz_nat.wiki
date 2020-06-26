@@ -14,10 +14,10 @@ Suivez le guide en commençant à la page [[Installation|Installation]], vous co
 #### Si vous êtes déjà plus aguerri 
 
 Vous pouvez accéder directement  à :
-- [[Initialisation|starter]] et [[QuickStart|quickstart]]
-- [[Problème et Analyse| problem]]
-- [[Module de WebScraping|scrap]]
-- [[Module de Diffusion de Prix|diffusion]]
-- [[Module d'Optimisation du stockage| stor_opt]]
-- [[Web App|app]]
-- [[Jeux de Tests|test]]
+- [[Initialisation|starter]] et [[QuickStart|Quickstart]]
+- [[Problème et Analyse| Problème_et_analyse]]
+- [[Module de WebScraping|WebScraper]]
+- [[Module de Diffusion de Prix|Diffusion_prix]]
+- [[Module d'Optimisation du stockage| storage_optimisation]]
+- [[Web App|App]]
+- [[Jeux de Tests|Tests]]
