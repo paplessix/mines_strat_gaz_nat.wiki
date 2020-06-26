@@ -1,22 +1,22 @@
 - [[Initialisation|starter]] et [[QuickStart|quickstart]]
 - [[Problème et Analyse| problem]]
-- [[Module de WebScraping|scrap]]
-  - Présentation
-  - Aspects Techniques
-- [[Module de Diffusion de Prix|diffusion]]
-  - Présentation
-  - Aspects techniques
-- [[Module d'Optimisation du stockage| stor_opt]]
-  - Présentation
-  - Modélisation
-  - Optimisation
-  - Distribution
-  - Pour aller plus loin 
-- [[Web App|app]]
-  - Présentation
-  - Aspects techniques
-- [[Jeux de Tests|test]]
-  - Test Scrap
-  - Test Diffusion
-  - Test Stockage
-  - Test WebApp
+- Module de WebScraping
+  - [[Présentation|scrap]]
+  - [[Aspects Techniques|scrap_tech]]
+- Module de Diffusion de Prix
+  - [[Présentation|diffusion]]
+  - [[Aspects techniques|diffusion_tech]]
+- Module d'Optimisation du stockage
+  - [[Présentation|stor_opt]]
+  - [[Modélisation| model]]
+  - [[Optimisation| opti]]
+  - [[Distribution des calculs| distrib ]]
+  - [[Pour aller plus loin| further ]]
+- Web App
+  - [[Présentation|app]]
+  - [[Aspects techniques| app_tech]]
+- Jeux de Tests
+  - [[Test Scrap|test]]
+  - [[Test Diffusio|test_diff]]
+  - [[Test Stockage|test_stock]]
+  - [[Test WebApp| test_app]]
