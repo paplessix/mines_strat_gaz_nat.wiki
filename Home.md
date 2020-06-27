@@ -1,4 +1,4 @@
-<img src = https://www.quelleenergie.fr/magazine/wp-content/uploads/2017/12/augmentation-prix-tarif-gaz-naturel-decembre-2017-min.jpg width = 100%>
+<img src = https://www.dunkerquelng.com/download/images/presentation/DKLNG-20170921-5923.jpg width = 100%>
 
 # Modèle de valorisation marché des stockages de gaz naturel
 
