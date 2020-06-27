@@ -34,4 +34,4 @@ Nous avons décomposé notre en approche en deux étapes majeures :
 1. **[[Modélisation| modèle]] d'un stockage de gaz** : Création d'une classe permettant de représenter le comportement réel d'un stockage de Gaz
 2. **[[Optimisation| optimisation]] de ce stockage** : Création d'une classe implémentant l'initialisation des contraintes, ainsi que l'optimisation du stockage
 
-A coté de cela nous avons développé divers scripts qui permettent la simple exécution d'une optimisation `exec.py`, la distribution du calcul entre des machines `bundle.py`, mais aussi la réduction/création d'arbres  évoquée dans une partie "Pour aller plus loin"
+A coté de cela nous avons développé divers scripts qui permettent la simple exécution d'une optimisation `exec.py`, la [[Distribution des calculs| distribution ]] entre des machines `bundle.py`, mais aussi la réduction/création d'arbres  évoquée dans une partie [[Pour aller plus loin| further ]]
