@@ -20,6 +20,8 @@ La classe fonctionne de la façon suivante :
 
 - La méthode `Optimizer.optimize` permet de lancer l'optimisation. La méthode choisie est la méthode `SLSQP`, car c'est la plus rapide. Elle repose sur [[scipy.minimize|https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize.html]]
 
+La méthode en elle même ne fait que modifier in-place l'attribut évolution de l'objet `Stockage`. Pour accéder aux résultats de l'optimisation on apelle l'attribut `evolution` de notre stockage. On peut calculer le profit réalisé  en utilisant la fonction de coût définie dans `optimizer.py` 
+en 
 Un Benchmark montre que le coût de calcul augmente fortement plus les périodes considérées sont longues. Ainsi compter 100s pour une optimisation sur une année :
 <p align = center>
 <img src =https://github.com/paplessix/mines_strat_gaz_nat/blob/master/img/benchmark.png?raw=true>
