@@ -1,4 +1,6 @@
-<img src =https://m.economictimes.com/thumb/msid-71288834,width-3684,height-2068,resizemode-4,imgsize-550306/stocks-market.jpg>
+<p align =center>
+<img src = https://github.com/paplessix/mines_strat_gaz_nat/blob/master/img/airport-bank-board-business-534216.jpg?raw=true width = 50%>
+</p>
 
 # Présentation du module de Web Scraping 
 
