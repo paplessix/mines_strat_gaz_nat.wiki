@@ -1,5 +1,5 @@
 <p align =center>
-<img src = https://github.com/paplessix/mines_strat_gaz_nat/blob/master/img/airport-bank-board-business-534216.jpg?raw=true width = 50%>
+<img src = https://www.agefi.fr/sites/agefi.fr/files/styles/w_1900/public/styles/panoramique/public/images/2019/01/gai1903_visuel.jpg?itok=Z7Y2gqcO width = 100%>
 </p>
 
 # Présentation du module de Web Scraping 
