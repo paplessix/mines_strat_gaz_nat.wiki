@@ -23,3 +23,5 @@ Nous avons pu nous intéresser à la création de ces arbres probabilistes, mais
 <p align = center>
 <img src =https://github.com/paplessix/mines_strat_gaz_nat/blob/master/img/scen_tree.png?raw=true width = 400><img src = https://github.com/paplessix/mines_strat_gaz_nat/blob/master/img/scen_tree_red.png?raw=true width = 400>
 </p>
+
+Nous ne sommes pas allé plus loin, mais cela serait la perspective suivant de notre travail, comment mettre en place même sur ces arbres de scénarios, des algorithmes d'optimisation stochastiques. L'étape suivante est de formaliser la structure de cet arbre, de construire une fonction de coût égale à l'espérance de cet arbre et enfin de proposer une algorithme d'optimisation. 
