@@ -18,7 +18,7 @@ La classe fonctionne de la façon suivante :
 
 > L'optimiseur prend en compte le tunnel ou simplement ou seulement les thresholds suivant si l'on a activé l'option tunnel au moment de la création du stockage. 
 
-- La méthode `Optimizer.optimize` permet de lancer l'optimisation. La méthode choisie est la méthode `SLSQP`, car c'est la plus rapide. 
+- La méthode `Optimizer.optimize` permet de lancer l'optimisation. La méthode choisie est la méthode `SLSQP`, car c'est la plus rapide. Elle repose sur [[`scipy.minimize`|https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize.html]]
 
 Un Benchmark montre que le coût de calcul augmente fortement plus les périodes considérées sont longues. Ainsi compter 100s pour une optimisation sur une année :
 <p align = center>
