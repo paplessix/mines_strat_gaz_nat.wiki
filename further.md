@@ -21,5 +21,5 @@ Nous avons pu nous intéresser à la création de ces arbres probabilistes, mais
 </p>
   - Cela permet d'obtenir une réduction significative du nombre de variable et rend l'optimisation stochastique envisageable :
 <p align = center>
-<img src =https://github.com/paplessix/mines_strat_gaz_nat/blob/master/img/scen_tree.png?raw=true width = 500><img src = https://github.com/paplessix/mines_strat_gaz_nat/blob/master/img/scen_tree_red.png?raw=true width = 500>
+<img src =https://github.com/paplessix/mines_strat_gaz_nat/blob/master/img/scen_tree.png?raw=true width = 400><img src = https://github.com/paplessix/mines_strat_gaz_nat/blob/master/img/scen_tree_red.png?raw=true width = 400>
 </p>
