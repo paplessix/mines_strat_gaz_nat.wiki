@@ -2,7 +2,7 @@
 
 _La présente étape consiste à optimiser la gestion d'un stockage de Gaz naturel en supposant que l'on connait parfaitement le prix du Gaz Naturel sur toute une période donnée._
 <p align = center>
-<img src = https://lh3.googleusercontent.com/proxy/EAl7MyPGy7JZYz_6pmB5Z0T9dtDTi-uzACBbpUUY3co-oXg7iaaqVmeTtTpQcMjLUI18bCDrqhdUPafxY53J0gIBVfa9QcWkx6CPNwnnfjc4WQqyulWa_C-iYMipE4gAeaVLqWYlLS9dvg>
+<img src = https://www.dunkerquelng.com/download/images/presentation/DKLNG-20170921-5923.jpg>
 </p>
 
 ###
