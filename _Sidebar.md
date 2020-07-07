@@ -1,4 +1,4 @@
-- [[Initialisation|Installation]] et [[QuickStart|Quickstart]]
+- [[Initialisation|Installation]]
 - [[Problème et Analyse| Problème_et_Analyse]]
 - Module de WebScraping
   - [[Présentation|WebScraper]]
