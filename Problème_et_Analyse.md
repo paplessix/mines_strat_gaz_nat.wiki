@@ -24,3 +24,4 @@ Ce travail se répartira en 3 parties :
 1. Création d'un module qui récupère les données de stockage de gaz sur le site de Powernext ( Opérateur de marché ). Cf. [Module 1](https://github.com/paplessix/mines_strat_gaz_nat/wiki/WebScraper)
 2. Création d'un module qui crée une diffusion de prix ensemble de réalisations d'un processus stochastique de l'évolution des prix Cf. [Module 2](https://github.com/paplessix/mines_strat_gaz_nat/wiki/Diffusion_prix)
 3. Création d'un module d'optimisation qui optimise la stratégie de gestion du stockage étant donnée une évolution de prix. Cf. [Module 3](https://github.com/paplessix/mines_strat_gaz_nat/wiki/storage_optimisation)
+4. En parallèle de ça on comptera une web app qui permettra de synthétiser et de visualiser tous les résultats intermédiaires et finaux. 
