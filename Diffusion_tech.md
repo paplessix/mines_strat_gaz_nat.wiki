@@ -16,7 +16,7 @@ Il y a aussi d'autres modèles qui formalise ce concept d'une façon différente
 
 On mentionnera juste l'existence du modèle de Gibson-Schwartz qui est très proche de celui mis en oeuvre finalement, à ceci près que le modèle GS utilise des facteurs légèrement différents pour le processus stochastique
 
-##Un modèle simple pour l'évolution du prix spot
+## Un modèle simple pour l'évolution du prix spot
 $$  \boxed{dS(t)^{s/w} = \alpha^{s/w}(Y_{S}(t) - S(t)^{s/w})dt + \sigma_{S}^{s/w}dW(t)^{s/w}}$$
 
 Paramètres : $\alpha^{s/w}$ - retour à la moyenne ou retour au forward 
@@ -30,5 +30,6 @@ Il s'agit ici d'utiliser des caractéristiques du marché de gaz naturel obtenu 
 ## Implémentation algorithmique
 
 
-##Utilisation du machine learning
+## Utilisation du machine learning
+
 Nous avons essayé de mettre en oeuvre une régression à l'aide d'un algorithme de machine learning supervisé (Random Forest). Cette régression utilise des features créés à patir des données historiques, avec les moyennes sur les précédents mois, les volatilités, les retours à la moyenne. Seulement, notre implémentation ne permettait pas d'incorporer des variables exogènes au système ce qui diminue grandement l'utilité du machine learning pour effectuer une prédiction de prix. Notons aussi la différence de lexique importante, les algorithmes de machine learning permettraient (avec les bonnes données) d'effectuer des prédictions plus ou moins précises du prix spot sur les jours à venir. Cependant, de par la nature aléatoire des processus stochastiques étudiés il est plus intéressant de générer un ensemble de diffusion de prix avec des scénarios respectant une même évolution 'macro' mais qui empruntent des chemins parfois très différent grâce à l'introduction d'un mouvement brownien dans la dynamique d'évolution du prix spot.
