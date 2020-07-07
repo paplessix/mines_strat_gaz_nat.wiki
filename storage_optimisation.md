@@ -35,3 +35,8 @@ Nous avons décomposé notre en approche en deux étapes majeures :
 2. **[[Optimisation| optimisation]] de ce stockage** : Création d'une classe implémentant l'initialisation des contraintes, ainsi que l'optimisation du stockage
 
 A coté de cela nous avons développé divers scripts qui permettent la simple exécution d'une optimisation `exec.py`, la [[Distribution des calculs| distribution ]] entre des machines `bundle.py`, mais aussi la réduction/création d'arbres  évoquée dans une partie [[Pour aller plus loin| further ]]
+
+Pour lancer une optimisation taper :
+```
+python strat_gaz/storage_optimisation/exec.py
+```
