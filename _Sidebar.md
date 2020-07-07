@@ -15,8 +15,5 @@
 - Web App
   - [[Présentation|App]]
   - [[Aspects techniques| App_tech]]
-- Jeux de Tests
-  - [[Test Scrap|Tests]]
-  - [[Test Diffusio|test_diff]]
-  - [[Test Stockage|test_stock]]
-  - [[Test WebApp| test_app]]
+- [[Jeux de Tests|Tests]]
+
