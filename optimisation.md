@@ -26,3 +26,11 @@ Un Benchmark montre que le coût de calcul augmente fortement plus les périodes
 <p align = center>
 <img src =https://github.com/paplessix/mines_strat_gaz_nat/blob/master/img/benchmark.png?raw=true>
 </p>
+
+**Edit**, une optimisation de l'implémentation et une meilleure utilisation de `numpy` permet de réduire drastiquement le temps de calcul.
+
+<p align = center>
+<img src =https://github.com/paplessix/mines_strat_gaz_nat/blob/master/img/benchmark2.png?raw=true>
+</p>
+
+Ce qui permet de grandement diminuer les temps de calcul
